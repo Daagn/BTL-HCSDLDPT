@@ -1,0 +1,5 @@
+﻿metric,metric_label,n_queries,genus_hit1_pct,genus_hit5_pct,genus_p_at_5_pct,genus_mrr,avg_search_ms
+balanced_euclidean,Euclid cân bằng 3 nhóm (birdfeat),378,3.17,11.11,2.49,0.0864,0.1086
+euclidean,Euclid thuần 62D,378,2.65,13.76,2.91,0.0891,0.067
+cosine,Khoảng cách Cosine,378,2.91,14.55,3.12,0.0963,0.0667
+random_baseline,Mức ngẫu nhiên (Baseline),378,0.8,3.89,0.8,,

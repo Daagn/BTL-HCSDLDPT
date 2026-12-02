@@ -1,0 +1,11 @@
+﻿recording_id,vietnamese_name,scientific_name,file_name,real_format,duration_s,top1_recording_id,top1_match,top1_distance,top1_similarity_pct,top2_species,top2_distance,extract_ms,search_ms,total_ms
+2,Dẽ mỏ rộng,Calidris falcinellus,002_Dẽ mỏ rộng (Calidris_falcinellus).wav,WAV,36.987,2,True,0.0,100.0,Chích đầm lầy nhỏ (Acrocephalus schoenobaenus),0.48557,313.97,0.47,321.68
+4,Le hôi cổ đen,Podiceps nigricollis,004_Le hôi cổ đen (Podiceps_nigricollis).wav,WAV,27.989,4,True,0.0,100.0,Chim nhiệt đới (Phaethon aethereus),0.66914,215.18,1.241,221.08
+5,Dẽ lớn,Calidris pugnax,005_Dẽ lớn (Calidris_pugnax).wav,WAV,28.271,5,True,0.0,100.0,Vịt trời (Anas poecilorhyncha),0.39751,228.24,0.392,231.54
+8,Dẽ cổ đỏ,Phalaropus lobatus,008_Dẽ cổ đỏ (Phalaropus_lobatus).wav,WAV,19.719,8,True,0.0,100.0,Cò nhạn (Anastomus oscitans),0.36708,169.34,0.487,174.48
+11,Mòng biển đầu trắng,Larus ridibundus,011_Mòng biển đầu trắng (Larus_ridibundus).wav,WAV,68.969,11,True,0.0,100.0,Kền kền Ấn Độ (Gyps indicus),0.38703,617.99,0.428,631.24
+1,Le hôi,Tachybaptus ruficollis,001_Le hôi (Tachybaptus_ruficollis).mp3,MP3,23.89,1,True,4.3e-06,99.9996,Khướu mào cổ hung (Garrulax ruficollis),0.50169,219.69,0.384,221.19
+3,Hoét Sibêri,Turdus eunomus,003_Hoét Sibêri (Turdus_eunomus).mp3,MP3,27.77,3,True,4.38e-05,99.9956,Oanh đuôi nhọn lưng vàng (Tarsiger chrysaeus),0.43345,250.9,0.375,252.51
+6,Mi đuôi dài,Heterophasia picaoides,006_Mi đuôi dài (Heterophasia_picaoides).mp3,MP3,67.499,6,True,1.04e-05,99.999,Chích châu Á (Phylloscopus inornatus),0.45328,526.76,0.43,529.34
+7,Hải yến đuôi chẻ đen,Hydrobates monorhis,007_Hải yến đuôi chẻ đen (Hydrobates_monorhis).mp3,MP3,74.188,7,True,2e-07,100.0,Nhàn Caxpia (Hydroprogne caspia),0.48495,745.4,0.387,747.48
+9,Sáo đất Dixon,Zoothera dixoni,009_Sáo đất Dixon (Zoothera_dixoni).mp3,MP3,50.472,9,True,1.12e-05,99.9989,Vịt cổ xanh (Anas platyrhynchos),0.41942,429.97,0.389,431.78

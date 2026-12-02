@@ -1,0 +1,51 @@
+﻿query_recording_id,query_species_vi,query_species_sci,query_genus,rank,hit_recording_id,hit_species_vi,hit_species_sci,hit_genus,same_genus,distance,similarity_pct,d_g1,d_g2,d_g3
+3,Hoét Sibêri,Turdus eunomus,Turdus,1,275,Oanh đuôi nhọn lưng vàng,Tarsiger chrysaeus,Tarsiger,False,0.43345,69.76,0.1433,0.5949,0.435
+3,Hoét Sibêri,Turdus eunomus,Turdus,2,446,Gõ kiến xanh gáy vàng,Picus flavinucha,Picus,False,0.47889,67.62,0.3296,0.596,0.4735
+3,Hoét Sibêri,Turdus eunomus,Turdus,3,43,Nhàn nhỏ,Sternula albifrons,Sternula,False,0.48166,67.49,0.3521,0.5781,0.4877
+3,Hoét Sibêri,Turdus eunomus,Turdus,4,665,Dẽ trán trắng,Calidris alpina,Calidris,False,0.50493,66.45,0.2721,0.7255,0.4056
+3,Hoét Sibêri,Turdus eunomus,Turdus,5,286,Bồng chanh,Alcedo atthis,Alcedo,False,0.50527,66.43,0.2192,0.666,0.5237
+73,Chiền chiện lưng xám,Prinia hodgsonii,Prinia,1,234,Vịt mắt trắng,Aythya nyroca,Aythya,False,0.42587,70.13,0.114,0.5335,0.4965
+73,Chiền chiện lưng xám,Prinia hodgsonii,Prinia,2,63,Chiền chiện núi,Prinia atrogularis,Prinia,True,0.43504,69.68,0.3445,0.4516,0.4951
+73,Chiền chiện lưng xám,Prinia hodgsonii,Prinia,3,133,Cò thìa mặt đen,Platalea minor,Platalea,False,0.44951,68.99,0.3655,0.4502,0.5195
+73,Chiền chiện lưng xám,Prinia hodgsonii,Prinia,4,119,Chích nâu đỏ,Phylloscopus collybita,Phylloscopus,False,0.45466,68.74,0.2386,0.3315,0.6733
+73,Chiền chiện lưng xám,Prinia hodgsonii,Prinia,5,101,Chích bụi rậm,Phylloscopus fuscatus,Phylloscopus,False,0.46262,68.37,0.4881,0.4172,0.4793
+117,Cu xanh chân vàng,Treron phoenicopterus,Treron,1,46,Diệc xám,Ardea cinerea,Ardea,False,0.27081,78.69,0.1918,0.219,0.3678
+117,Cu xanh chân vàng,Treron phoenicopterus,Treron,2,313,Bói cá lớn,Megaceryle lugubris,Megaceryle,False,0.33516,74.9,0.1689,0.3877,0.3977
+117,Cu xanh chân vàng,Treron phoenicopterus,Treron,3,80,Cu ngói,Streptopelia tranquebarica,Streptopelia,False,0.38043,72.44,0.2392,0.4422,0.4259
+117,Cu xanh chân vàng,Treron phoenicopterus,Treron,4,583,Chào mào,Pycnonotus jocosus,Pycnonotus,False,0.41651,70.6,0.2936,0.5142,0.4121
+117,Cu xanh chân vàng,Treron phoenicopterus,Treron,5,30,Cốc đế,Phalacrocorax carbo,Phalacrocorax,False,0.45385,68.78,0.4884,0.4631,0.4061
+591,Bông lau Trung Quốc,Pycnonotus sinensis,Pycnonotus,1,644,Hút mật bụng vạch,Arachnothera magna,Arachnothera,False,0.83419,54.52,0.5241,0.4942,1.2525
+591,Bông lau Trung Quốc,Pycnonotus sinensis,Pycnonotus,2,541,Én cát,Riparia chinensis,Riparia,False,0.86532,53.61,0.352,1.0655,0.9935
+591,Bông lau Trung Quốc,Pycnonotus sinensis,Pycnonotus,3,185,Đớp ruồi họng hung,Ficedula strophiata,Ficedula,False,0.92402,51.97,0.7098,1.1121,0.906
+591,Bông lau Trung Quốc,Pycnonotus sinensis,Pycnonotus,4,182,Đớp ruồi Mugi,Ficedula mugimaki,Ficedula,False,0.95208,51.23,0.0838,1.3041,1.0058
+591,Bông lau Trung Quốc,Pycnonotus sinensis,Pycnonotus,5,222,Mòng két mày trắng,Spatula querquedula,Spatula,False,0.97031,50.75,0.4612,1.1773,1.1072
+5,Dẽ lớn,Calidris pugnax,Calidris,1,217,Vịt trời,Anas poecilorhyncha,Anas,False,0.39751,71.56,0.3721,0.4388,0.3782
+5,Dẽ lớn,Calidris pugnax,Calidris,2,11,Mòng biển đầu trắng,Larus ridibundus,Larus,False,0.40688,71.08,0.262,0.4872,0.4366
+5,Dẽ lớn,Calidris pugnax,Calidris,3,205,Bìm bịp nhỏ,Centropus bengalensis,Centropus,False,0.42792,70.03,0.4017,0.5157,0.3495
+5,Dẽ lớn,Calidris pugnax,Calidris,4,295,Kền kền Ấn Độ,Gyps indicus,Gyps,False,0.43471,69.7,0.3778,0.4714,0.4493
+5,Dẽ lớn,Calidris pugnax,Calidris,5,418,Gà so họng đen,Arborophila torqueola,Arborophila,False,0.44785,69.07,0.3893,0.4896,0.4588
+376,Cu rốc đầu xám,Psilopogon faiostrictus,Psilopogon,1,164,Ngỗng trời,Anser anser,Anser,False,0.71343,58.36,0.0866,0.8233,0.9174
+376,Cu rốc đầu xám,Psilopogon faiostrictus,Psilopogon,2,78,Cò ruồi,Bubulcus ibis,Bubulcus,False,0.77699,56.27,0.2462,1.0578,0.7948
+376,Cu rốc đầu xám,Psilopogon faiostrictus,Psilopogon,3,489,Khướu lùn cánh xanh,Minla cyanouroptera,Minla,False,0.78574,56.0,0.1635,1.0607,0.8369
+376,Cu rốc đầu xám,Psilopogon faiostrictus,Psilopogon,4,127,Cu xanh đuôi nhọn,Treron apicauda,Treron,False,0.79658,55.66,0.1177,1.0702,0.8628
+376,Cu rốc đầu xám,Psilopogon faiostrictus,Psilopogon,5,156,Vẹt ngực đỏ,Psittacula alexandri,Psittacula,False,0.81178,55.19,0.3359,1.0332,0.8925
+636,Hút mật bụng hung,Aethopyga ignicauda,Aethopyga,1,343,Rẻ quạt bụng vàng,Rhipidura hypoxantha,Rhipidura,False,0.37687,72.63,0.2896,0.3158,0.4924
+636,Hút mật bụng hung,Aethopyga ignicauda,Aethopyga,2,77,Chiền chiện bụng vàng,Prinia polychroa,Prinia,False,0.54672,64.65,0.3774,0.5937,0.6339
+636,Hút mật bụng hung,Aethopyga ignicauda,Aethopyga,3,124,Chích ngực vàng,Phylloscopus cantator,Phylloscopus,False,0.64423,60.82,0.6948,0.5895,0.6441
+636,Hút mật bụng hung,Aethopyga ignicauda,Aethopyga,4,357,Rẻ quạt Java,Rhipidura javanica,Rhipidura,False,0.68249,59.44,0.3975,0.7486,0.824
+636,Hút mật bụng hung,Aethopyga ignicauda,Aethopyga,5,532,Ô tác Bengal,Houbaropsis bengalensis,Houbaropsis,False,0.69417,59.03,0.3162,0.8557,0.7832
+97,Chích châu Á,Phylloscopus inornatus,Phylloscopus,1,6,Mi đuôi dài,Heterophasia picaoides,Heterophasia,False,0.45328,68.81,0.4103,0.4528,0.4929
+97,Chích châu Á,Phylloscopus inornatus,Phylloscopus,2,109,Chích mày vàng,Phylloscopus humei,Phylloscopus,True,0.4735,67.87,0.1066,0.4204,0.696
+97,Chích châu Á,Phylloscopus inornatus,Phylloscopus,3,124,Chích ngực vàng,Phylloscopus cantator,Phylloscopus,True,0.48459,67.36,0.0818,0.4344,0.7135
+97,Chích châu Á,Phylloscopus inornatus,Phylloscopus,4,23,Hoét ngực đen,Turdus dissimilis,Turdus,False,0.48684,67.26,0.1878,0.5112,0.6438
+97,Chích châu Á,Phylloscopus inornatus,Phylloscopus,5,564,Phường chèo má xám,Pericrocotus solaris,Pericrocotus,False,0.50097,66.62,0.1516,0.5661,0.6399
+397,Khướu xám,Garrulax maesi,Garrulax,1,238,Yến hàng,Caprimulgus jotaka,Caprimulgus,False,0.64409,60.82,0.0566,0.5329,0.9785
+397,Khướu xám,Garrulax maesi,Garrulax,2,601,Choắt chân đỏ,Tringa totanus,Tringa,False,0.66057,60.22,0.4245,0.7153,0.7856
+397,Khướu xám,Garrulax maesi,Garrulax,3,452,Chuối tiêu họng đốm,Gampsorhynchus rufulus,Gampsorhynchus,False,0.71068,58.46,0.5063,0.9239,0.6366
+397,Khướu xám,Garrulax maesi,Garrulax,4,183,Vịt mồng,Sarkidiornis melanotos,Sarkidiornis,False,0.73599,57.6,0.4192,0.8577,0.8447
+397,Khướu xám,Garrulax maesi,Garrulax,5,250,Vịt mỏ nhọn,Mergus squamatus,Mergus,False,0.73815,57.53,0.1739,0.8894,0.9018
+17,Mòng biển đầu nâu,Larus brunnicephalus,Larus,1,131,Chích đầm lầy lớn,Acrocephalus arundinaceus,Acrocephalus,False,0.52824,65.43,0.2034,0.657,0.6034
+17,Mòng biển đầu nâu,Larus brunnicephalus,Larus,2,573,Dẽ giun châu Á,Gallinago megala,Gallinago,False,0.53374,65.2,0.4276,0.6442,0.5067
+17,Mòng biển đầu nâu,Larus brunnicephalus,Larus,3,11,Mòng biển đầu trắng,Larus ridibundus,Larus,True,0.55235,64.42,0.1162,0.5536,0.7715
+17,Mòng biển đầu nâu,Larus brunnicephalus,Larus,4,198,Vịt đầu vàng,Mareca penelope,Mareca,False,0.55405,64.35,0.1681,0.7339,0.5951
+17,Mòng biển đầu nâu,Larus brunnicephalus,Larus,5,246,Vịt biển,Aythya marila,Aythya,False,0.57276,63.58,0.1366,0.524,0.8312

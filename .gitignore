@@ -1,0 +1,18 @@
+# Bỏ qua thư mục báo cáo theo yêu cầu
+report/
+
+# Môi trường ảo Python & file cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# File cấu hình mật khẩu cục bộ
+.env
+
+# Hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

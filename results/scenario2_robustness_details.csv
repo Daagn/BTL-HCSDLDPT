@@ -1,0 +1,76 @@
+﻿transform_code,transform_label,recording_id,vietnamese_name,scientific_name,query_duration_s,true_rank,hit_top1,hit_top5,reciprocal_rank,dist_to_self,top1_species,top1_distance,extract_ms,search_ms
+gain_minus_12db,Giảm âm lượng -12 dB,5,Dẽ lớn,Calidris pugnax,28.271,1,True,True,1.0,0.0,Dẽ lớn (Calidris pugnax),0.0,193.45,0.421
+active_10s,Cắt 10s năng lượng cao,5,Dẽ lớn,Calidris pugnax,10.0,1,True,True,1.0,0.19967,Dẽ lớn (Calidris pugnax),0.19967,74.45,1.09
+middle_5s,Cắt 5s giữa bản ghi,5,Dẽ lớn,Calidris pugnax,5.0,2,False,True,0.5,0.40446,Cò bợ Mã Lai (Ardeola speciosa),0.37763,38.09,0.364
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),5,Dẽ lớn,Calidris pugnax,28.271,19,False,False,0.05263157894736842,0.80437,Chim nghệ lớn (Oriolus oriolus),0.61777,202.02,0.461
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),5,Dẽ lớn,Calidris pugnax,28.271,60,False,False,0.016666666666666666,1.26537,Cò ngàng lớn (Ardea alba),0.66778,251.77,0.503
+gain_minus_12db,Giảm âm lượng -12 dB,3,Hoét Sibêri,Turdus eunomus,27.77,1,True,True,1.0,5e-05,Hoét Sibêri (Turdus eunomus),5e-05,276.65,0.53
+active_10s,Cắt 10s năng lượng cao,3,Hoét Sibêri,Turdus eunomus,10.0,1,True,True,1.0,0.12569,Hoét Sibêri (Turdus eunomus),0.12569,99.56,0.535
+middle_5s,Cắt 5s giữa bản ghi,3,Hoét Sibêri,Turdus eunomus,5.0,1,True,True,1.0,0.33197,Hoét Sibêri (Turdus eunomus),0.33197,56.39,1.249
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),3,Hoét Sibêri,Turdus eunomus,27.77,1,True,True,1.0,0.31905,Hoét Sibêri (Turdus eunomus),0.31905,294.67,0.481
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),3,Hoét Sibêri,Turdus eunomus,27.77,108,False,False,0.009259259259259259,1.0115,Én lưng đỏ (Cecropis daurica),0.3153,250.93,0.432
+gain_minus_12db,Giảm âm lượng -12 dB,218,Đớp ruồi xanh xám,Ficedula sapphira,28.285,1,True,True,1.0,0.0,Đớp ruồi xanh xám (Ficedula sapphira),0.0,201.93,0.558
+active_10s,Cắt 10s năng lượng cao,218,Đớp ruồi xanh xám,Ficedula sapphira,10.0,1,True,True,1.0,0.13045,Đớp ruồi xanh xám (Ficedula sapphira),0.13045,72.53,0.375
+middle_5s,Cắt 5s giữa bản ghi,218,Đớp ruồi xanh xám,Ficedula sapphira,5.0,1,True,True,1.0,0.24946,Đớp ruồi xanh xám (Ficedula sapphira),0.24946,37.91,0.379
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),218,Đớp ruồi xanh xám,Ficedula sapphira,28.285,1,True,True,1.0,0.15111,Đớp ruồi xanh xám (Ficedula sapphira),0.15111,201.51,0.572
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),218,Đớp ruồi xanh xám,Ficedula sapphira,28.285,7,False,False,0.14285714285714285,0.64908,Cò ngàng lớn (Ardea alba),0.55292,200.45,0.424
+gain_minus_12db,Giảm âm lượng -12 dB,397,Khướu xám,Garrulax maesi,26.712,1,True,True,1.0,7e-05,Khướu xám (Garrulax maesi),7e-05,187.47,0.417
+active_10s,Cắt 10s năng lượng cao,397,Khướu xám,Garrulax maesi,10.0,2,False,True,0.5,0.76125,Khướu mào khoang cổ (Garrulax chinensis),0.69807,75.12,0.377
+middle_5s,Cắt 5s giữa bản ghi,397,Khướu xám,Garrulax maesi,5.0,1,True,True,1.0,0.36184,Khướu xám (Garrulax maesi),0.36184,41.57,0.431
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),397,Khướu xám,Garrulax maesi,26.712,134,False,False,0.007462686567164179,1.33984,Vịt mốc (Anas acuta),0.76642,184.91,0.481
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),397,Khướu xám,Garrulax maesi,26.712,297,False,False,0.003367003367003367,1.6873,Choắt mỏ cong lớn (Numenius arquata),0.69327,192.02,0.421
+gain_minus_12db,Giảm âm lượng -12 dB,73,Chiền chiện lưng xám,Prinia hodgsonii,27.699,1,True,True,1.0,0.0,Chiền chiện lưng xám (Prinia hodgsonii),0.0,201.63,0.447
+active_10s,Cắt 10s năng lượng cao,73,Chiền chiện lưng xám,Prinia hodgsonii,10.0,1,True,True,1.0,0.09691,Chiền chiện lưng xám (Prinia hodgsonii),0.09691,72.98,0.648
+middle_5s,Cắt 5s giữa bản ghi,73,Chiền chiện lưng xám,Prinia hodgsonii,5.0,1,True,True,1.0,0.1031,Chiền chiện lưng xám (Prinia hodgsonii),0.1031,41.17,0.368
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),73,Chiền chiện lưng xám,Prinia hodgsonii,27.699,1,True,True,1.0,0.0928,Chiền chiện lưng xám (Prinia hodgsonii),0.0928,222.64,0.757
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),73,Chiền chiện lưng xám,Prinia hodgsonii,27.699,3,False,True,0.3333333333333333,0.43693,Oanh cổ đỏ (Calliope calliope),0.30003,219.09,0.421
+gain_minus_12db,Giảm âm lượng -12 dB,97,Chích châu Á,Phylloscopus inornatus,25.2,1,True,True,1.0,0.0,Chích châu Á (Phylloscopus inornatus),0.0,181.11,0.403
+active_10s,Cắt 10s năng lượng cao,97,Chích châu Á,Phylloscopus inornatus,10.0,1,True,True,1.0,0.11389,Chích châu Á (Phylloscopus inornatus),0.11389,73.96,0.364
+middle_5s,Cắt 5s giữa bản ghi,97,Chích châu Á,Phylloscopus inornatus,5.0,1,True,True,1.0,0.12806,Chích châu Á (Phylloscopus inornatus),0.12806,39.36,0.383
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),97,Chích châu Á,Phylloscopus inornatus,25.2,11,False,False,0.09090909090909091,0.63912,Chích chân khỏe (Phylloscopus tenellipes),0.49607,179.15,0.405
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),97,Chích châu Á,Phylloscopus inornatus,25.2,67,False,False,0.014925373134328358,1.32654,Chích chân khỏe (Phylloscopus tenellipes),0.69784,179.72,0.42
+gain_minus_12db,Giảm âm lượng -12 dB,117,Cu xanh chân vàng,Treron phoenicopterus,24.726,1,True,True,1.0,0.0,Cu xanh chân vàng (Treron phoenicopterus),0.0,187.94,0.43
+active_10s,Cắt 10s năng lượng cao,117,Cu xanh chân vàng,Treron phoenicopterus,10.0,1,True,True,1.0,0.05586,Cu xanh chân vàng (Treron phoenicopterus),0.05586,71.85,0.433
+middle_5s,Cắt 5s giữa bản ghi,117,Cu xanh chân vàng,Treron phoenicopterus,5.0,1,True,True,1.0,0.13381,Cu xanh chân vàng (Treron phoenicopterus),0.13381,39.09,0.361
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),117,Cu xanh chân vàng,Treron phoenicopterus,24.726,1,True,True,1.0,0.08874,Cu xanh chân vàng (Treron phoenicopterus),0.08874,171.96,0.403
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),117,Cu xanh chân vàng,Treron phoenicopterus,24.726,32,False,False,0.03125,0.62409,Oanh cổ đỏ (Calliope calliope),0.41803,177.41,0.498
+gain_minus_12db,Giảm âm lượng -12 dB,376,Cu rốc đầu xám,Psilopogon faiostrictus,28.407,1,True,True,1.0,0.0,Cu rốc đầu xám (Psilopogon faiostrictus),0.0,218.44,0.476
+active_10s,Cắt 10s năng lượng cao,376,Cu rốc đầu xám,Psilopogon faiostrictus,10.0,1,True,True,1.0,0.11093,Cu rốc đầu xám (Psilopogon faiostrictus),0.11093,74.04,0.505
+middle_5s,Cắt 5s giữa bản ghi,376,Cu rốc đầu xám,Psilopogon faiostrictus,5.0,1,True,True,1.0,0.14739,Cu rốc đầu xám (Psilopogon faiostrictus),0.14739,39.39,0.363
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),376,Cu rốc đầu xám,Psilopogon faiostrictus,28.407,1,True,True,1.0,0.36883,Cu rốc đầu xám (Psilopogon faiostrictus),0.36883,214.64,0.858
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),376,Cu rốc đầu xám,Psilopogon faiostrictus,28.407,32,False,False,0.03125,0.83139,Dẽ lớn (Calidris pugnax),0.628,209.61,0.401
+gain_minus_12db,Giảm âm lượng -12 dB,591,Bông lau Trung Quốc,Pycnonotus sinensis,30.224,1,True,True,1.0,0.00441,Bông lau Trung Quốc (Pycnonotus sinensis),0.00441,240.13,0.433
+active_10s,Cắt 10s năng lượng cao,591,Bông lau Trung Quốc,Pycnonotus sinensis,10.0,1,True,True,1.0,0.19273,Bông lau Trung Quốc (Pycnonotus sinensis),0.19273,81.98,0.437
+middle_5s,Cắt 5s giữa bản ghi,591,Bông lau Trung Quốc,Pycnonotus sinensis,5.0,1,True,True,1.0,0.35901,Bông lau Trung Quốc (Pycnonotus sinensis),0.35901,41.54,0.419
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),591,Bông lau Trung Quốc,Pycnonotus sinensis,30.224,214,False,False,0.004672897196261682,1.39378,Cò ngàng lớn (Ardea alba),0.51879,224.53,0.409
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),591,Bông lau Trung Quốc,Pycnonotus sinensis,30.224,268,False,False,0.0037313432835820895,1.8539,Cò ngàng lớn (Ardea alba),0.77687,224.32,0.521
+gain_minus_12db,Giảm âm lượng -12 dB,616,Choắt lớn mỏ vàng,Tringa guttifer,28.7,1,True,True,1.0,0.0,Choắt lớn mỏ vàng (Tringa guttifer),0.0,207.87,0.45
+active_10s,Cắt 10s năng lượng cao,616,Choắt lớn mỏ vàng,Tringa guttifer,10.0,1,True,True,1.0,0.14317,Choắt lớn mỏ vàng (Tringa guttifer),0.14317,70.06,0.725
+middle_5s,Cắt 5s giữa bản ghi,616,Choắt lớn mỏ vàng,Tringa guttifer,5.0,1,True,True,1.0,0.26079,Choắt lớn mỏ vàng (Tringa guttifer),0.26079,38.15,0.371
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),616,Choắt lớn mỏ vàng,Tringa guttifer,28.7,1,True,True,1.0,0.10877,Choắt lớn mỏ vàng (Tringa guttifer),0.10877,215.3,0.551
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),616,Choắt lớn mỏ vàng,Tringa guttifer,28.7,5,False,True,0.2,0.5401,Oanh cổ đỏ (Calliope calliope),0.49481,213.04,0.415
+gain_minus_12db,Giảm âm lượng -12 dB,389,Cắt lưng xám,Falco columbarius,26.691,1,True,True,1.0,0.0,Cắt lưng xám (Falco columbarius),0.0,183.08,0.436
+active_10s,Cắt 10s năng lượng cao,389,Cắt lưng xám,Falco columbarius,10.0,1,True,True,1.0,0.09894,Cắt lưng xám (Falco columbarius),0.09894,74.5,0.402
+middle_5s,Cắt 5s giữa bản ghi,389,Cắt lưng xám,Falco columbarius,5.0,1,True,True,1.0,0.18579,Cắt lưng xám (Falco columbarius),0.18579,39.07,0.371
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),389,Cắt lưng xám,Falco columbarius,26.691,1,True,True,1.0,0.06522,Cắt lưng xám (Falco columbarius),0.06522,190.37,0.436
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),389,Cắt lưng xám,Falco columbarius,26.691,1,True,True,1.0,0.30066,Cắt lưng xám (Falco columbarius),0.30066,188.01,0.665
+gain_minus_12db,Giảm âm lượng -12 dB,49,Diệc Sumatra,Ardea sumatrana,26.109,1,True,True,1.0,0.0,Diệc Sumatra (Ardea sumatrana),0.0,181.65,0.391
+active_10s,Cắt 10s năng lượng cao,49,Diệc Sumatra,Ardea sumatrana,10.0,1,True,True,1.0,0.15007,Diệc Sumatra (Ardea sumatrana),0.15007,74.84,0.413
+middle_5s,Cắt 5s giữa bản ghi,49,Diệc Sumatra,Ardea sumatrana,5.0,1,True,True,1.0,0.16272,Diệc Sumatra (Ardea sumatrana),0.16272,39.5,0.452
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),49,Diệc Sumatra,Ardea sumatrana,26.109,1,True,True,1.0,0.49597,Diệc Sumatra (Ardea sumatrana),0.49597,186.98,0.413
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),49,Diệc Sumatra,Ardea sumatrana,26.109,190,False,False,0.005263157894736842,0.92137,Vịt mắt trắng (Aythya nyroca),0.50855,183.73,0.411
+gain_minus_12db,Giảm âm lượng -12 dB,446,Gõ kiến xanh gáy vàng,Picus flavinucha,29.196,1,True,True,1.0,0.0001,Gõ kiến xanh gáy vàng (Picus flavinucha),0.0001,199.65,0.51
+active_10s,Cắt 10s năng lượng cao,446,Gõ kiến xanh gáy vàng,Picus flavinucha,10.0,1,True,True,1.0,0.34172,Gõ kiến xanh gáy vàng (Picus flavinucha),0.34172,71.63,0.372
+middle_5s,Cắt 5s giữa bản ghi,446,Gõ kiến xanh gáy vàng,Picus flavinucha,5.0,3,False,True,0.3333333333333333,0.47028,Cắt lưng xám (Falco columbarius),0.4149,39.47,0.396
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),446,Gõ kiến xanh gáy vàng,Picus flavinucha,29.196,89,False,False,0.011235955056179775,0.82977,Én lưng đỏ (Cecropis daurica),0.40294,200.91,0.414
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),446,Gõ kiến xanh gáy vàng,Picus flavinucha,29.196,166,False,False,0.006024096385542169,1.43398,Cò ngàng lớn (Ardea alba),0.49093,207.24,0.479
+gain_minus_12db,Giảm âm lượng -12 dB,636,Hút mật bụng hung,Aethopyga ignicauda,28.287,1,True,True,1.0,1e-05,Hút mật bụng hung (Aethopyga ignicauda),1e-05,200.17,0.571
+active_10s,Cắt 10s năng lượng cao,636,Hút mật bụng hung,Aethopyga ignicauda,10.0,1,True,True,1.0,0.0818,Hút mật bụng hung (Aethopyga ignicauda),0.0818,71.91,0.383
+middle_5s,Cắt 5s giữa bản ghi,636,Hút mật bụng hung,Aethopyga ignicauda,5.0,1,True,True,1.0,0.12733,Hút mật bụng hung (Aethopyga ignicauda),0.12733,39.78,0.404
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),636,Hút mật bụng hung,Aethopyga ignicauda,28.287,2,False,True,0.5,0.56719,Rẻ quạt bụng vàng (Rhipidura hypoxantha),0.53759,197.71,0.826
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),636,Hút mật bụng hung,Aethopyga ignicauda,28.287,13,False,False,0.07692307692307693,0.99155,Yến đuôi nhọn họng trắng (Apus nipalensis),0.76446,201.61,1.076
+gain_minus_12db,Giảm âm lượng -12 dB,17,Mòng biển đầu nâu,Larus brunnicephalus,21.498,1,True,True,1.0,1e-05,Mòng biển đầu nâu (Larus brunnicephalus),1e-05,151.85,0.387
+active_10s,Cắt 10s năng lượng cao,17,Mòng biển đầu nâu,Larus brunnicephalus,10.0,1,True,True,1.0,0.33731,Mòng biển đầu nâu (Larus brunnicephalus),0.33731,73.29,0.379
+middle_5s,Cắt 5s giữa bản ghi,17,Mòng biển đầu nâu,Larus brunnicephalus,5.0,1,True,True,1.0,0.22171,Mòng biển đầu nâu (Larus brunnicephalus),0.22171,38.69,0.443
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),17,Mòng biển đầu nâu,Larus brunnicephalus,21.498,16,False,False,0.0625,0.78611,Vịt mốc (Anas acuta),0.49213,151.4,0.388
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),17,Mòng biển đầu nâu,Larus brunnicephalus,21.498,110,False,False,0.00909090909090909,1.25896,Choắt mỏ thẳng đuôi vằn (Limosa lapponica),0.66359,155.58,0.393

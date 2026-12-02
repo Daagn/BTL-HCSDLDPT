@@ -1,0 +1,6 @@
+﻿case_id,description,status,top1_result,message
+E1_missing_file,Tệp không tồn tại,REJECTED_SAFELY,-,FileNotFoundError: Không tìm thấy tệp âm thanh truy vấn: C:\Users\222277~1\AppData\Local\Temp\bird_edge_q93i70ux\khong_ton_tai.mp3
+E2_empty_file,Tệp rỗng (0 byte),REJECTED_SAFELY,-,ValueError: Tệp âm thanh rỗng (0 byte): empty.wav
+E3_invalid_format,Tệp sai định dạng (text giả .wav),REJECTED_SAFELY,-,ValueError: Không nhận diện được định dạng (không phải WAV/MP3)
+E4_very_short_0.1s,"Tệp rất ngắn (0.1 giây, sóng sin 3 kHz)",HANDLED_WITH_WARNING,Bồ câu Nicoba (d=2.132),Tệp âm thanh rất ngắn (0.100s < 0.5s); kết quả thống kê mean/std có thể kém ổn định.
+E5_pure_silence_3s,Tệp im lặng hoàn toàn (3 giây),HANDLED_WITH_WARNING,Bồ câu Nicoba (d=2.152),Tín hiệu gần như im lặng hoàn toàn (RMS < 1e-6); kết quả tìm kiếm có thể không có ý nghĩa.

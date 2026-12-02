@@ -1,0 +1,173 @@
+dedup=sha256  tổng vector=670  n_ref=500  bị loại=170
+Giá trị bị chặn ±5 (trên các nội dung tham chiếu): 68/31000
+Chiều có IQR≈0: không
+  018_Sáo đất nâu (Zoothera_dixoni).mp3  ~  009_Sáo đất Dixon (Zoothera_dixoni).mp3
+  044_Nhàn nhỏ (Sternula_albifrons).wav  ~  044_Nhàn nhỏ (Sternula_albifrons).mp3
+  059_Nhàn xám (Chlidonias_leucopterus).mp3  ~  050_Nhàn lưng nâu (Chlidonias_leucopterus).wav
+  062_Nhàn đầu xám (Chlidonias_hybrida).mp3  ~  047_Nhàn bụng đen (Chlidonias_hybrida).wav
+  068_Gầm ghì đá (Columba_livia).wav  ~  068_Gầm ghì đá (Columba_livia).mp3
+  069_Chiền chiện đầu nâu (Prinia_subflava).wav  ~  069_Chiền chiện đầu nâu (Prinia_subflava).mp3
+  072_Chiền chiện lưng xám (Prinia_hodgsonii).wav  ~  072_Chiền chiện lưng xám (Prinia_hodgsonii).mp3
+  076_Cò ruồi (Bubulcus_ibis).wav  ~  076_Cò ruồi (Bubulcus_ibis).mp3
+  078_Chiền chiện bụng hung (Prinia_striata).wav  ~  078_Chiền chiện bụng hung (Prinia_striata).mp3
+  079_Cò xanh (Butorides_striata).wav  ~  079_Cò xanh (Butorides_striata).mp3
+  086_Gầm ghì đầu hung (Macropygia_ruficeps).wav  ~  086_Gầm ghì đầu hung (Macropygia_ruficeps).mp3
+  087_Chích đuôi cụt bụng xanh (Phylloscopus_trochiloides).wav  ~  087_Chích đuôi cụt bụng xanh (Phylloscopus_trochiloides).mp3
+  090_Chích châu Á (Phylloscopus_inornatus).wav  ~  090_Chích châu Á (Phylloscopus_inornatus).mp3
+  096_Chích Vân Nam (Phylloscopus_yunnanensis).wav  ~  096_Chích Vân Nam (Phylloscopus_yunnanensis).mp3
+  102_Chích mày vàng (Phylloscopus_humei).wav  ~  102_Chích mày vàng (Phylloscopus_humei).mp3
+  103_Vạc rạ (Botaurus_stellaris).wav  ~  103_Vạc rạ (Botaurus_stellaris).mp3
+  105_Chích ngực hung (Phylloscopus_castaniceps).wav  ~  105_Chích ngực hung (Phylloscopus_castaniceps).mp3
+  107_Cu xanh chân vàng (Treron_phoenicopterus).wav  ~  107_Cu xanh chân vàng (Treron_phoenicopterus).mp3
+  108_Chích nâu đỏ (Phylloscopus_collybita).wav  ~  108_Chích nâu đỏ (Phylloscopus_collybita).mp3
+  109_Cò quăm cánh xanh (Pseudibis_davisoni).wav  ~  109_Cò quăm cánh xanh (Pseudibis_davisoni).mp3
+  112_Cò quăm lớn (Pseudibis_gigantea).wav  ~  112_Cò quăm lớn (Pseudibis_gigantea).mp3
+  117_Chích đầm lầy lớn (Acrocephalus_arundinaceus).wav  ~  117_Chích đầm lầy lớn (Acrocephalus_arundinaceus).mp3
+  124_Giang sen (Mycteria_leucocephala).wav  ~  124_Giang sen (Mycteria_leucocephala).mp3
+  128_Vẹt đuôi ngắn (Psittinus_cyanurus).wav  ~  128_Vẹt đuôi ngắn (Psittinus_cyanurus).mp3
+  134_Vẹt cổ hồng (Psittacula_krameri).wav  ~  134_Vẹt cổ hồng (Psittacula_krameri).mp3
+  135_Chích bông đầu vàng (Prinia_flaviventris).mp3  ~  060_Chiền chiện đồng vàng (Prinia_flaviventris).mp3
+  144_Đớp ruồi Sibêri (Muscicapa_sibirica).wav  ~  144_Đớp ruồi Sibêri (Muscicapa_sibirica).mp3
+  145_Le nâu (Dendrocygna_javanica).wav  ~  145_Le nâu (Dendrocygna_javanica).mp3
+  147_Đớp ruồi nâu (Muscicapa_muttui).wav  ~  147_Đớp ruồi nâu (Muscicapa_muttui).mp3
+  148_Ngỗng trời (Anser_anser).wav  ~  148_Ngỗng trời (Anser_anser).mp3
+  149_Khát nước (Phaenicophaeus_tristis).wav  ~  149_Khát nước (Phaenicophaeus_tristis).mp3
+  150_Đớp ruồi ngực nâu (Muscicapa_ferruginea).wav  ~  150_Đớp ruồi ngực nâu (Muscicapa_ferruginea).mp3
+  151_Ngỗng đầu sọc (Anser_indicus).wav  ~  151_Ngỗng đầu sọc (Anser_indicus).mp3
+  154_Vịt vàng (Tadorna_ferruginea).wav  ~  154_Vịt vàng (Tadorna_ferruginea).mp3
+  157_Vịt khoang (Tadorna_tadorna).wav  ~  157_Vịt khoang (Tadorna_tadorna).mp3
+  165_Đớp ruồi họng hung (Ficedula_strophiata).wav  ~  165_Đớp ruồi họng hung (Ficedula_strophiata).mp3
+  166_Le khoang cổ (Nettapus_coromandelianus).wav  ~  166_Le khoang cổ (Nettapus_coromandelianus).mp3
+  167_Tìm vịt vằn (Cacomantis_sonneratii).wav  ~  167_Tìm vịt vằn (Cacomantis_sonneratii).mp3
+  168_Đớp ruồi mày trắng (Ficedula_westermanni).wav  ~  168_Đớp ruồi mày trắng (Ficedula_westermanni).mp3
+  169_Uyên ương (Aix_galericulata).wav  ~  169_Uyên ương (Aix_galericulata).mp3
+  170_Tìm vịt (Cacomantis_merulinus).wav  ~  170_Tìm vịt (Cacomantis_merulinus).mp3
+  172_Vịt đầu vàng (Mareca_penelope).wav  ~  172_Vịt đầu vàng (Mareca_penelope).mp3
+  176_Bìm bịp lớn (Centropus_sinensis).mp3  ~  152_Chèo chẹo lớn (Centropus_sinensis).mp3
+  178_Vịt cánh trắng (Mareca_strepera).wav  ~  178_Vịt cánh trắng (Mareca_strepera).mp3
+  180_Đớp ruồi mắt đen (Ficedula_westermanni).mp3  ~  168_Đớp ruồi mày trắng (Ficedula_westermanni).mp3
+  181_Mòng két (Anas_crecca).wav  ~  181_Mòng két (Anas_crecca).mp3
+  182_Cú lợn lưng xám (Tyto_alba).wav  ~  182_Cú lợn lưng xám (Tyto_alba).mp3
+  184_Vịt cổ xanh (Anas_platyrhynchos).wav  ~  184_Vịt cổ xanh (Anas_platyrhynchos).mp3
+  185_Cú lợn (Tyto_javanica).wav  ~  185_Cú lợn (Tyto_javanica).mp3
+  186_Đớp ruồi Nhật Bản (Ficedula_narcissina).wav  ~  186_Đớp ruồi Nhật Bản (Ficedula_narcissina).mp3
+  190_Vịt mốc (Anas_acuta).wav  ~  190_Vịt mốc (Anas_acuta).mp3
+  193_Mòng két mày trắng (Spatula_querquedula).wav  ~  193_Mòng két mày trắng (Spatula_querquedula).mp3
+  195_Đớp ruồi trán đen (Ficedula_hyperythra).mp3  ~  174_Đớp ruồi mày hung (Ficedula_hyperythra).mp3
+  198_Đớp ruồi cằm đen (Ficedula_westermanni).mp3  ~  168_Đớp ruồi mày trắng (Ficedula_westermanni).mp3
+  199_Vịt đầu đỏ (Aythya_ferina).wav  ~  199_Vịt đầu đỏ (Aythya_ferina).mp3
+  201_Đớp ruồi trắng (Ficedula_albicilla).wav  ~  201_Đớp ruồi trắng (Ficedula_albicilla).mp3
+  202_Vịt mắt trắng (Aythya_nyroca).wav  ~  202_Vịt mắt trắng (Aythya_nyroca).mp3
+  207_Đớp ruồi cằm xanh (Cyornis_rubeculoides).wav  ~  207_Đớp ruồi cằm xanh (Cyornis_rubeculoides).mp3
+  208_Vịt mào (Aythya_fuligula).wav  ~  208_Vịt mào (Aythya_fuligula).mp3
+  210_Đớp ruồi họng vàng (Cyornis_tickelliae).wav  ~  210_Đớp ruồi họng vàng (Cyornis_tickelliae).mp3
+  212_Yến đuôi nhọn họng trắng (Apus_nipalensis).wav  ~  212_Yến đuôi nhọn họng trắng (Apus_nipalensis).mp3
+  217_Ó cá (Pandion_haliaetus).wav  ~  217_Ó cá (Pandion_haliaetus).mp3
+  222_Oanh cổ đỏ (Calliope_calliope).wav  ~  222_Oanh cổ đỏ (Calliope_calliope).mp3
+  223_Diều mào (Aviceda_leuphotes).wav  ~  223_Diều mào (Aviceda_leuphotes).mp3
+  224_Yến hông trắng (Apus_pacificus).mp3  ~  215_Yến đuôi nhọn lưng bạc (Apus_pacificus).mp3
+  225_Oanh cổ xanh (Luscinia_svecica).wav  ~  225_Oanh cổ xanh (Luscinia_svecica).mp3
+  226_Diều ăn ong (Pernis_ptilorhynchus).wav  ~  226_Diều ăn ong (Pernis_ptilorhynchus).mp3
+  227_Yến cằm trắng (Apus_nipalensis).mp3  ~  212_Yến đuôi nhọn họng trắng (Apus_nipalensis).mp3
+  234_Oanh đuôi nhọn lưng vàng (Tarsiger_chrysaeus).wav  ~  234_Oanh đuôi nhọn lưng vàng (Tarsiger_chrysaeus).mp3
+  239_Nuốc đuôi hồng (Harpactes_wardi).wav  ~  239_Nuốc đuôi hồng (Harpactes_wardi).mp3
+  242_Bồng chanh rừng (Alcedo_hercules).wav  ~  242_Bồng chanh rừng (Alcedo_hercules).mp3
+  248_Bồng chanh tai xanh (Alcedo_meninting).wav  ~  248_Bồng chanh tai xanh (Alcedo_meninting).mp3
+  249_Chích chòe nước nhỏ (Enicurus_scouleri).wav  ~  249_Chích chòe nước nhỏ (Enicurus_scouleri).mp3
+  250_Kền kền Bengal (Gyps_bengalensis).wav  ~  250_Kền kền Bengal (Gyps_bengalensis).mp3
+  256_Đại bàng đầu trọc (Aegypius_monachus).wav  ~  256_Đại bàng đầu trọc (Aegypius_monachus).mp3
+  258_Chích chòe nước đốm trắng (Enicurus_immaculatus).wav  ~  258_Chích chòe nước đốm trắng (Enicurus_immaculatus).mp3
+  275_Bói cá nhỏ (Ceryle_rudis).wav  ~  275_Bói cá nhỏ (Ceryle_rudis).mp3
+  276_Hoét đuôi dài (Saxicola_maurus).wav  ~  276_Hoét đuôi dài (Saxicola_maurus).mp3
+  282_Oanh mày xanh (Tarsiger_cyanurus).mp3  ~  228_Oanh lưng xanh (Tarsiger_cyanurus).mp3
+  286_Ưng lớn (Accipiter_gentilis).wav  ~  286_Ưng lớn (Accipiter_gentilis).mp3
+  288_Cô cô xanh (Saxicola_caprata).wav  ~  288_Cô cô xanh (Saxicola_caprata).mp3
+  294_Sẻ bụi lưng xanh (Pnoepyga_pusilla).wav  ~  294_Sẻ bụi lưng xanh (Pnoepyga_pusilla).mp3
+  298_Diều Nhật Bản (Butastur_liventer).wav  ~  298_Diều Nhật Bản (Butastur_liventer).mp3
+  299_Đầu rìu (Upupa_epops).wav  ~  299_Đầu rìu (Upupa_epops).mp3
+  301_Đại bàng Mã Lai (Nisaetus_cirrhatus).wav  ~  301_Đại bàng Mã Lai (Nisaetus_cirrhatus).mp3
+  303_Rẻ quạt họng trắng (Rhipidura_albicollis).wav  ~  303_Rẻ quạt họng trắng (Rhipidura_albicollis).mp3
+  304_Đại bàng đen (Ictinaetus_malaiensis).mp3  ~  280_Ưng lưng đen (Ictinaetus_malaiensis).mp3
+  306_Rẻ quạt mày trắng (Rhipidura_aureola).wav  ~  306_Rẻ quạt mày trắng (Rhipidura_aureola).mp3
+  315_Thiên đường đuôi đen (Terpsiphone_atrocaudata).wav  ~  315_Thiên đường đuôi đen (Terpsiphone_atrocaudata).mp3
+  316_Diều đầu nâu (Clanga_clanga).wav  ~  316_Diều đầu nâu (Clanga_clanga).mp3
+  319_Đại bàng núi (Aquila_fasciata).wav  ~  319_Đại bàng núi (Aquila_fasciata).mp3
+  329_Cu rốc đầu xám (Psilopogon_faiostrictus).wav  ~  329_Cu rốc đầu xám (Psilopogon_faiostrictus).mp3
+  330_Khướu đầu trắng (Garrulax_leucolophus).wav  ~  330_Khướu đầu trắng (Garrulax_leucolophus).mp3
+  331_Cắt lưng hung (Falco_tinnunculus).wav  ~  331_Cắt lưng hung (Falco_tinnunculus).mp3
+  332_Cu rốc đầu vàng (Psilopogon_henricii).wav  ~  332_Cu rốc đầu vàng (Psilopogon_henricii).mp3
+  334_Cắt Amur (Falco_amurensis).wav  ~  334_Cắt Amur (Falco_amurensis).mp3
+  337_Cắt lưng xám (Falco_columbarius).wav  ~  337_Cắt lưng xám (Falco_columbarius).mp3
+  338_Cu rốc họng xanh (Psilopogon_asiaticus).wav  ~  338_Cu rốc họng xanh (Psilopogon_asiaticus).mp3
+  339_Khướu đầu đen (Garrulax_affinis).wav  ~  339_Khướu đầu đen (Garrulax_affinis).mp3
+  343_Cắt bụng hung (Falco_severus).wav  ~  343_Cắt bụng hung (Falco_severus).mp3
+  344_Cu rốc đầu đen (Psilopogon_oorti).mp3  ~  326_Cu rốc bụng nâu (Psilopogon_oorti).mp3
+  350_Vẹo cổ (Jynx_torquilla).wav  ~  350_Vẹo cổ (Jynx_torquilla).mp3
+  363_Bò chao (Garrulax_sannio).mp3  ~  335_Khướu ngực đen (Garrulax_merulinus).mp3
+  364_Gà so họng đen (Arborophila_torqueola).wav  ~  364_Gà so họng đen (Arborophila_torqueola).mp3
+  366_Khướu vằn (Trochalopteron_lineatum).wav  ~  366_Khướu vằn (Trochalopteron_lineatum).mp3
+  368_Gõ kiến nhỏ bụng hung (Dendrocopos_hyperythrus).wav  ~  368_Gõ kiến nhỏ bụng hung (Dendrocopos_hyperythrus).mp3
+  369_Khướu vảy (Trochalopteron_squamatum).wav  ~  369_Khướu vảy (Trochalopteron_squamatum).mp3
+  375_Khướu đầu hung (Trochalopteron_henrici).wav  ~  375_Khướu đầu hung (Trochalopteron_henrici).mp3
+  380_Gõ kiến nâu (Dendrocopos_macei).wav  ~  380_Gõ kiến nâu (Dendrocopos_macei).mp3
+  381_Khướu đầu đen má xám (Stachyris_nigricollis).wav  ~  381_Khướu đầu đen má xám (Stachyris_nigricollis).mp3
+  399_Chuối tiêu họng đốm (Gampsorhynchus_rufulus).wav  ~  399_Chuối tiêu họng đốm (Gampsorhynchus_rufulus).mp3
+  401_Gõ kiến xanh hông đỏ (Chrysocolaptes_lucidus).wav  ~  401_Gõ kiến xanh hông đỏ (Chrysocolaptes_lucidus).mp3
+  406_Trĩ đỏ (Phasianus_colchicus).wav  ~  406_Trĩ đỏ (Phasianus_colchicus).mp3
+  410_Gõ kiến vàng lớn (Dinopium_benghalense).wav  ~  410_Gõ kiến vàng lớn (Dinopium_benghalense).mp3
+  412_Gà tiền mặt vàng (Polyplectron_bicalcaratum).wav  ~  412_Gà tiền mặt vàng (Polyplectron_bicalcaratum).mp3
+  416_Gõ kiến nâu cổ đỏ (Chrysocolaptes_lucidus).mp3  ~  401_Gõ kiến xanh hông đỏ (Chrysocolaptes_lucidus).mp3
+  419_Gõ kiến đầu rằn (Dendrocopos_major).wav  ~  419_Gõ kiến đầu rằn (Dendrocopos_major).mp3
+  421_Sếu đầu đỏ (Grus_antigone).wav  ~  421_Sếu đầu đỏ (Grus_antigone).mp3
+  423_Khướu vằn đầu đen (Trochalopteron_affine).wav  ~  423_Khướu vằn đầu đen (Trochalopteron_affine).mp3
+  424_Sếu cổ trắng (Grus_vipio).wav  ~  424_Sếu cổ trắng (Grus_vipio).mp3
+  426_Khướu vằn gáy xanh (Trochalopteron_erythrocephalum).wav  ~  426_Khướu vằn gáy xanh (Trochalopteron_erythrocephalum).mp3
+  427_Sếu xám (Grus_grus).wav  ~  427_Sếu xám (Grus_grus).mp3
+  431_Mỏ rộng đỏ (Cymbirhynchus_macrorhynchos).mp3  ~  428_Mỏ rộng đen (Cymbirhynchus_macrorhynchos).mp3
+  434_Mỏ rộng hồng (Smithornis_capensis).wav  ~  434_Mỏ rộng hồng (Smithornis_capensis).mp3
+  436_Gà nước vằn (Rallina_fasciata).wav  ~  436_Gà nước vằn (Rallina_fasciata).mp3
+  442_Cuốc chân đỏ (Rallina_fasciata).mp3  ~  436_Gà nước vằn (Rallina_fasciata).mp3
+  444_Lách tách đầu đốm (Culicicapa_ceylonensis).wav  ~  444_Lách tách đầu đốm (Culicicapa_ceylonensis).mp3
+  445_Cuốc ngực trắng (Amaurornis_phoenicurus).mp3  ~  433_Gà nước họng trắng (Amaurornis_phoenicurus).mp3
+  447_Lách tách mày trắng (Culicicapa_ceylonensis).mp3  ~  444_Lách tách đầu đốm (Culicicapa_ceylonensis).mp3
+  448_Cuốc ngực xám (Gallirallus_striatus).wav  ~  448_Cuốc ngực xám (Gallirallus_striatus).mp3
+  459_Lách tách đầu nâu (Culicicapa_ceylonensis).mp3  ~  444_Lách tách đầu đốm (Culicicapa_ceylonensis).mp3
+  467_Đuôi cụt cánh xanh (Pitta_moluccensis).wav  ~  467_Đuôi cụt cánh xanh (Pitta_moluccensis).mp3
+  468_Lách tách má xám (Culicicapa_ceylonensis).mp3  ~  444_Lách tách đầu đốm (Culicicapa_ceylonensis).mp3
+  473_Én nhà (Hirundo_rustica).wav  ~  473_Én nhà (Hirundo_rustica).mp3
+  475_Ô tác Bengal (Houbaropsis_bengalensis).wav  ~  475_Ô tác Bengal (Houbaropsis_bengalensis).mp3
+  489_Khướu mào cổ hung (Garrulax_ruficollis).wav  ~  489_Khướu mào cổ hung (Garrulax_ruficollis).mp3
+  490_Gà lôi nước Ấn Độ (Metopidius_indicus).wav  ~  490_Gà lôi nước Ấn Độ (Metopidius_indicus).mp3
+  492_Khướu mào họng đốm (Garrulax_subunicolor).wav  ~  492_Khướu mào họng đốm (Garrulax_subunicolor).mp3
+  495_Khướu mào cổ trắng (Garrulax_albogularis).wav  ~  495_Khướu mào cổ trắng (Garrulax_albogularis).mp3
+  497_Chìa vôi vàng (Motacilla_flava).wav  ~  497_Chìa vôi vàng (Motacilla_flava).mp3
+  499_Cà kheo đầu trắng (Himantopus_leucocephalus).wav  ~  499_Cà kheo đầu trắng (Himantopus_leucocephalus).mp3
+  501_Khướu mào bụng trắng (Garrulax_albogularis).mp3  ~  495_Khướu mào cổ trắng (Garrulax_albogularis).mp3
+  502_Cà kheo mỏ cong (Recurvirostra_avosetta).wav  ~  502_Cà kheo mỏ cong (Recurvirostra_avosetta).mp3
+  505_Dẽ gà (Gallinago_gallinago).wav  ~  505_Dẽ gà (Gallinago_gallinago).mp3
+  517_Dẽ giun Swinhoe (Gallinago_megala).mp3  ~  514_Dẽ giun châu Á (Gallinago_megala).mp3
+  519_Khướu mỏ dẹt vàng (Paradoxornis_flavirostris).wav  ~  519_Khướu mỏ dẹt vàng (Paradoxornis_flavirostris).mp3
+  520_Dẽ giun thường (Gallinago_gallinago).mp3  ~  505_Dẽ gà (Gallinago_gallinago).mp3
+  521_Chào mào vàng mào đen (Pycnonotus_flaviventris).wav  ~  521_Chào mào vàng mào đen (Pycnonotus_flaviventris).mp3
+  525_Khướu mỏ dẹt to (Conostoma_aemodium).wav  ~  525_Khướu mỏ dẹt to (Conostoma_aemodium).mp3
+  526_Choắt mỏ thẳng đuôi đen (Limosa_limosa).wav  ~  526_Choắt mỏ thẳng đuôi đen (Limosa_limosa).mp3
+  531_Chích bụng vàng (Abroscopus_superciliaris).mp3  ~  081_Chích đuôi cụt bụng vàng (Abroscopus_superciliaris).mp3
+  532_Choắt mỏ cong bé (Numenius_phaeopus).wav  ~  532_Choắt mỏ cong bé (Numenius_phaeopus).mp3
+  534_Bạc má (Parus_cinereus).wav  ~  534_Bạc má (Parus_cinereus).mp3
+  538_Choắt chân đỏ (Tringa_totanus).wav  ~  538_Choắt chân đỏ (Tringa_totanus).mp3
+  543_Bạc má rừng (Sylviparus_modestus).wav  ~  543_Bạc má rừng (Sylviparus_modestus).mp3
+  544_Choắt đốm đen (Tringa_erythropus).wav  ~  544_Choắt đốm đen (Tringa_erythropus).mp3
+  548_Cành cạch lớn (Alophoixus_flaveolus).wav  ~  548_Cành cạch lớn (Alophoixus_flaveolus).mp3
+  553_Choắt bụng trắng (Tringa_ochropus).wav  ~  553_Choắt bụng trắng (Tringa_ochropus).mp3
+  555_Trèo cây Himalaya (Sitta_himalayensis).wav  ~  555_Trèo cây Himalaya (Sitta_himalayensis).mp3
+  556_Choắt bụng xám (Tringa_brevipes).wav  ~  556_Choắt bụng xám (Tringa_brevipes).mp3
+  557_Cành cạch xám (Hemixos_flavala).mp3  ~  512_Chào mào khoang cổ (Hemixos_flavala).mp3
+  560_Cành cạch hung (Criniger_ochraceus).mp3  ~  545_Bông lau tai vằn (Criniger_ochraceus).mp3
+  562_Choắt nhỏ (Actitis_hypoleucos).wav  ~  562_Choắt nhỏ (Actitis_hypoleucos).mp3
+  563_Cành cạch núi (Alophoixus_flaveolus).mp3  ~  548_Cành cạch lớn (Alophoixus_flaveolus).mp3
+  570_Hút mật bụng hung (Aethopyga_ignicauda).wav  ~  570_Hút mật bụng hung (Aethopyga_ignicauda).mp3
+  574_Dẽ lưng nâu (Calidris_canutus).wav  ~  574_Dẽ lưng nâu (Calidris_canutus).mp3
+  583_Dẽ lưng đen (Calidris_temminckii).wav  ~  583_Dẽ lưng đen (Calidris_temminckii).mp3
+  585_Hút mật họng đen (Aethopyga_saturata).mp3  ~  579_Hút mật lưng đen (Aethopyga_saturata).mp3
+  586_Dẽ ngón dài (Calidris_subminuta).wav  ~  586_Dẽ ngón dài (Calidris_subminuta).mp3
+  594_Hút mật Nêpan (Aethopyga_nipalensis).mp3  ~  588_Hút mật họng tím (Aethopyga_nipalensis).mp3

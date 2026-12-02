@@ -1,0 +1,6 @@
+﻿transform_code,transform_label,n_queries,top1_acc_pct,top5_acc_pct,mrr,mean_dist_to_self,median_rank,mean_extract_ms
+gain_minus_12db,Giảm âm lượng -12 dB,15,100.0,100.0,1.0,0.0003,1.0,200.9
+active_10s,Cắt 10s năng lượng cao,15,93.33,100.0,0.9667,0.196,1.0,75.5
+middle_5s,Cắt 5s giữa bản ghi,15,86.67,100.0,0.9222,0.2432,1.0,40.6
+noise_snr20,Thêm nhiễu trắng (SNR 20 dB),15,53.33,60.0,0.582,0.5367,1.0,202.6
+noise_snr10,Thêm nhiễu trắng (SNR 10 dB),15,6.67,20.0,0.1256,1.0088,60.0,203.6

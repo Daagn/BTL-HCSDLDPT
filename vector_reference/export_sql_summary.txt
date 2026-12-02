@@ -1,0 +1,163 @@
+Algorithm: birdfeat-1.1
+DB assets accepted by SHA-256: 500
+Extraction runs: 500
+Storage vectors (66D): 500
+Search vectors (62D): 500
+Total vectors: 1000
+Duration metadata warnings (not SHA mismatch): 155
+Unmatched/duplicate extra source files skipped: 170
+WARN asset_id=7 007_Hải yến đuôi chẻ đen (Hydrobates_monorhis).mp3: dur 74.188!=74.224
+WARN asset_id=9 009_Sáo đất Dixon (Zoothera_dixoni).mp3: dur 50.472!=50.504
+WARN asset_id=16 016_Bồ nông chân xám (Pelecanus_philippensis).mp3: dur 28.97!=29.0
+WARN asset_id=18 019_Chim điên mặt xanh (Sula_dactylatra).mp3: dur 38.74!=38.776
+WARN asset_id=19 021_Hoét lưng đen (Turdus_kessleri).mp3: dur 34.824!=34.857
+WARN asset_id=26 028_Cốc đế nhỏ (Phalacrocorax_fuscicollis).mp3: dur 12.984!=13.018
+WARN asset_id=30 032_Nhàn mào (Thalasseus_bergii).mp3: dur 46.2!=46.234
+WARN asset_id=35 037_Chim cổ rắn phương Đông (Anhinga_melanogaster).mp3: dur 14.054!=14.076
+WARN asset_id=37 039_Hoét mày trắng (Turdus_obscurus).mp3: dur 69.925!=69.936
+WARN asset_id=49 051_Hoét đuôi cụt mày trắng (Brachypteryx_leucophris).mp3: dur 30.792!=30.835
+WARN asset_id=57 060_Chiền chiện đồng vàng (Prinia_flaviventris).mp3: dur 20.904!=20.918
+WARN asset_id=58 061_Cò trắng (Egretta_garzetta).mp3: dur 9.979!=10.005
+WARN asset_id=61 066_Chiền chiện họng đen (Prinia_rufescens).mp3: dur 12.637!=12.648
+WARN asset_id=62 067_Cò bạch (Egretta_sacra).mp3: dur 23.171!=23.16
+WARN asset_id=66 071_Bồ câu nâu (Columba_punicea).mp3: dur 14.808!=14.836
+WARN asset_id=72 077_Cu ngói (Streptopelia_tranquebarica).mp3: dur 10.318!=10.346
+WARN asset_id=75 080_Cu gáy (Spilopelia_chinensis).mp3: dur 32.157!=32.185
+WARN asset_id=76 081_Chích đuôi cụt bụng vàng (Abroscopus_superciliaris).mp3: dur 10.752!=10.78
+WARN asset_id=78 083_Gầm ghì vằn (Macropygia_unchall).mp3: dur 55.885!=55.896
+WARN asset_id=79 084_Chích đuôi cụt (Abroscopus_schisticeps).mp3: dur 24.398!=24.435
+WARN asset_id=84 089_Cu luồng (Chalcophaps_indica).mp3: dur 62.171!=62.187
+WARN asset_id=87 092_Bồ câu Nicoba (Caloenas_nicobarica).mp3: dur 17.241!=17.279
+WARN asset_id=89 094_Cò nâu (Ixobrychus_eurhythmus).mp3: dur 10.005!=10.03
+WARN asset_id=90 095_Cu xanh đầu xám (Treron_phayrei).mp3: dur 36.911!=36.927
+WARN asset_id=94 101_Cu xanh đuôi đen (Treron_bicinctus).mp3: dur 53.917!=53.939
+WARN asset_id=97 104_Cu xanh mỏ quặp (Treron_curvirostra).mp3: dur 12.382!=12.398
+WARN asset_id=99 106_Cò quăm đầu đen (Threskiornis_melanocephalus).mp3: dur 6.818!=6.843
+WARN asset_id=103 110_Cu xanh Seimun (Treron_seimundi).mp3: dur 9.397!=9.408
+WARN asset_id=109 116_Cu xanh sáo (Treron_sphenurus).mp3: dur 39.24!=39.281
+WARN asset_id=111 118_Cò thìa mặt đen (Platalea_minor).mp3: dur 102.975!=102.865
+WARN asset_id=113 120_Chích đầu nhọn mày đen (Locustella_lanceolata).mp3: dur 76.248!=76.276
+WARN asset_id=114 121_Cò lạo xám (Mycteria_cinerea).mp3: dur 137.247!=137.264
+WARN asset_id=116 123_Chích sậy lớn (Acrocephalus_orientalis).mp3: dur 60.5!=60.528
+WARN asset_id=119 127_Cò nhạn (Anastomus_oscitans).mp3: dur 14.289!=14.31
+WARN asset_id=123 132_Chích mỏ rộng (Tickellia_hodgsoni).mp3: dur 14.76!=14.788
+WARN asset_id=126 138_Chích bông đuôi dài (Prinia_buchanani).mp3: dur 21.456!=21.489
+WARN asset_id=127 139_Già đẫy Java (Leptoptilos_javanicus).mp3: dur 60.63!=60.658
+WARN asset_id=128 140_Vẹt đầu hồng (Psittacula_roseata).mp3: dur 35.422!=35.438
+WARN asset_id=129 140_Đớp ruồi xám (Muscicapa_dauurica).mp3: dur 30.637!=30.648
+WARN asset_id=130 143_Vẹt ngực đỏ (Psittacula_alexandri).mp3: dur 72.288!=72.308
+WARN asset_id=139 152_Chèo chẹo lớn (Centropus_sinensis).mp3: dur 58.723!=58.776
+WARN asset_id=141 155_Bắt cô trói cột (Cuculus_micropterus).mp3: dur 22.416!=22.457
+WARN asset_id=144 158_Đớp ruồi lưng vàng (Ficedula_zanthopygia).mp3: dur 31.272!=31.314
+WARN asset_id=145 160_Ngan cánh trắng (Asarcornis_scutulata).mp3: dur 12.912!=12.927
+WARN asset_id=146 161_Cu cu phương Đông (Cuculus_optatus).mp3: dur 3.448!=3.502
+WARN asset_id=147 162_Đớp ruồi Mugi (Ficedula_mugimaki).mp3: dur 15.151!=15.194
+WARN asset_id=148 163_Vịt mồng (Sarkidiornis_melanotos).mp3: dur 25.848!=27.992
+WARN asset_id=149 164_Cu cu nhỏ (Cuculus_poliocephalus).mp3: dur 13.976!=13.987
+WARN asset_id=158 174_Đớp ruồi mày hung (Ficedula_hyperythra).mp3: dur 60.408!=60.452
+WARN asset_id=159 175_Vịt lưỡi liềm (Mareca_falcata).mp3: dur 16.771!=16.797
+WARN asset_id=161 179_Bìm bịp nhỏ (Centropus_bengalensis).mp3: dur 10.736!=10.752
+WARN asset_id=172 194_Cú tai nâu (Otus_lettia).mp3: dur 26.437!=26.448
+WARN asset_id=179 203_Yến núi (Lyncornis_macrotis).mp3: dur 34.534!=34.496
+WARN asset_id=186 211_Vịt biển (Aythya_marila).mp3: dur 11.976!=11.997
+WARN asset_id=188 213_Đớp ruồi xanh (Cyornis_concretus).mp3: dur 31.152!=31.179
+WARN asset_id=189 214_Vịt mỏ nhọn (Mergus_squamatus).mp3: dur 7.732!=7.756
+WARN asset_id=190 215_Yến đuôi nhọn lưng bạc (Apus_pacificus).mp3: dur 31.717!=31.728
+WARN asset_id=195 220_Diều hoa Jerdon (Aviceda_jerdoni).mp3: dur 16.872!=16.889
+WARN asset_id=202 229_Diều trắng (Elanus_caeruleus).mp3: dur 60.912!=60.978
+WARN asset_id=204 231_Oanh đuôi cụt lưng xanh (Tarsiger_rufilatus).mp3: dur 41.81!=41.822
+WARN asset_id=206 233_Nuốc bụng đỏ (Harpactes_erythrocephalus).mp3: dur 23.902!=23.943
+WARN asset_id=209 236_Nuốc bụng vàng (Harpactes_oreskios).mp3: dur 76.539!=76.557
+WARN asset_id=210 237_Oanh đuôi nhọn mày trắng (Tarsiger_indicus).mp3: dur 20.088!=20.132
+WARN asset_id=220 252_Chích chòe nước trán trắng (Enicurus_leschenaulti).mp3: dur 20.784!=20.819
+WARN asset_id=222 254_Sả vằn (Lacedo_pulchella).mp3: dur 13.813!=13.824
+WARN asset_id=230 265_Diều hoa Miến Điện (Spilornis_cheela).mp3: dur 22.176!=22.217
+WARN asset_id=232 267_Đuôi đỏ núi đá mày xanh (Phoenicurus_frontalis).mp3: dur 41.169!=41.209
+WARN asset_id=234 269_Sả khoang cổ (Todiramphus_chloris).mp3: dur 19.464!=19.478
+WARN asset_id=242 278_Trảu lớn (Nyctyornis_athertoni).mp3: dur 36.127!=36.143
+WARN asset_id=248 285_Cô cô đầu xám (Saxicola_ferreus).mp3: dur 20.323!=20.34
+WARN asset_id=253 290_Trảu họng vàng (Merops_viridis).mp3: dur 12.069!=12.114
+WARN asset_id=255 293_Sả rừng (Coracias_affinis).mp3: dur 39.993!=40.037
+WARN asset_id=263 302_Cao cát bụng trắng (Anthracoceros_albirostris).mp3: dur 43.912!=43.856
+WARN asset_id=267 307_Đại bàng đầu nâu (Nisaetus_nanus).mp3: dur 42.083!=42.106
+WARN asset_id=268 308_Hồng hoàng (Buceros_bicornis).mp3: dur 10.2!=10.217
+WARN asset_id=269 309_Rẻ quạt Java (Rhipidura_javanica).mp3: dur 71.21!=71.279
+WARN asset_id=270 310_Đại bàng má trắng (Nisaetus_nipalensis).mp3: dur 14.643!=14.655
+WARN asset_id=278 320_Cu rốc lớn (Megalaima_lineata).mp3: dur 47.83!=47.855
+WARN asset_id=281 323_Cu rốc đít đỏ (Psilopogon_haemacephalus).mp3: dur 27.264!=27.288
+WARN asset_id=283 326_Cu rốc bụng nâu (Psilopogon_oorti).mp3: dur 24.973!=25.026
+WARN asset_id=284 328_Cắt nhỏ bụng trắng (Microhierax_melanoleucos).mp3: dur 8.699!=8.737
+WARN asset_id=289 333_Khướu khoang cổ (Garrulax_pectoralis).mp3: dur 33.593!=33.649
+WARN asset_id=292 335_Khướu ngực đen (Garrulax_merulinus).mp3: dur 29.688!=29.717
+WARN asset_id=298 342_Khướu xám (Garrulax_maesi).mp3: dur 26.712!=26.74
+WARN asset_id=300 345_Khướu bạc má (Trochalopteron_chrysopterum).mp3: dur 17.424!=17.452
+WARN asset_id=301 346_Cắt Ấn Độ (Falco_jugger).mp3: dur 17.998!=18.052
+WARN asset_id=302 347_Cu rốc cổ đỏ (Psilopogon_lagrandieri).mp3: dur 21.812!=21.838
+WARN asset_id=305 351_Khướu cằm hung (Pellorneum_ruficeps).mp3: dur 55.488!=55.509
+WARN asset_id=306 352_Chim đa đa (Francolinus_pintadeanus).mp3: dur 30.171!=30.223
+WARN asset_id=307 353_Gõ kiến lùn đầu vàng (Picumnus_innominatus).mp3: dur 10.553!=10.579
+WARN asset_id=308 355_Chim cút Nhật Bản (Coturnix_japonica).mp3: dur 12.278!=12.302
+WARN asset_id=309 356_Gõ kiến lùn mày trắng (Sasia_ochracea).mp3: dur 27.576!=27.621
+WARN asset_id=310 357_Khướu ngực đốm (Pellorneum_albiventre).mp3: dur 44.605!=44.616
+WARN asset_id=314 362_Gõ kiến nhỏ mày trắng (Yungipicus_maculatus).mp3: dur 69.982!=69.998
+WARN asset_id=317 367_Gà so họng hung (Arborophila_rufogularis).mp3: dur 30.888!=30.907
+WARN asset_id=320 370_Gà so họng trắng (Arborophila_brunneopectus).mp3: dur 12.669!=12.712
+WARN asset_id=322 372_Khướu mặt đen (Garrulax_perspicillatus).mp3: dur 51.959!=51.971
+WARN asset_id=326 377_Gõ kiến nhỏ sườn đỏ (Dendrocopos_atratus).mp3: dur 52.944!=52.971
+WARN asset_id=331 383_Gõ kiến đen bụng trắng (Dryocopus_javensis).mp3: dur 24.085!=24.133
+WARN asset_id=332 385_Gà lôi tía (Tragopan_temminckii).mp3: dur 30.668!=29.877
+WARN asset_id=334 387_Khướu đuôi đỏ (Trochalopteron_milnei).mp3: dur 82.536!=82.559
+WARN asset_id=338 393_Chuối tiêu mỏ to (Pomatorhinus_schisticeps).mp3: dur 63.033!=63.078
+WARN asset_id=340 396_Chuối tiêu đất (Pomatorhinus_ochraceiceps).mp3: dur 23.341!=23.352
+WARN asset_id=341 398_Gõ kiến đầu đỏ (Dinopium_javanense).mp3: dur 9.796!=9.84
+WARN asset_id=343 400_Gà lôi trắng (Lophura_nycthemera).mp3: dur 85.933!=85.944
+WARN asset_id=348 407_Gõ kiến vàng nhỏ (Chrysophlegma_flavinucha).mp3: dur 50.678!=50.697
+WARN asset_id=349 409_Gà tiền mặt đỏ (Polyplectron_germaini).mp3: dur 43.86!=43.875
+WARN asset_id=354 414_Họa mi đất mày trắng (Napothera_epilepidota).mp3: dur 18.612!=18.644
+WARN asset_id=356 418_Công lục (Pavo_muticus).mp3: dur 69.695!=69.747
+WARN asset_id=362 425_Gõ kiến xám (Picus_canus).mp3: dur 24.864!=24.881
+WARN asset_id=367 429_Khướu lùn cánh xanh (Minla_cyanouroptera).mp3: dur 13.093!=13.104
+WARN asset_id=369 433_Gà nước họng trắng (Amaurornis_phoenicurus).mp3: dur 44.292!=44.304
+WARN asset_id=371 435_Khướu lùn đuôi đỏ (Minla_strigula).mp3: dur 31.008!=31.051
+WARN asset_id=374 440_Mỏ rộng hung (Corydon_sumatranus).mp3: dur 9.864!=9.893
+WARN asset_id=378 446_Đuôi cụt gáy xanh (Pitta_cyanea).mp3: dur 27.977!=28.018
+WARN asset_id=381 450_Cuốc lùn (Zapornia_pusilla).mp3: dur 30.216!=30.234
+WARN asset_id=383 452_Đuôi cụt đầu hung (Pitta_oatesi).mp3: dur 9.517!=9.528
+WARN asset_id=384 454_Cuốc ngực nâu (Zapornia_bicolor).mp3: dur 25.26!=25.282
+WARN asset_id=386 457_Cuốc nâu (Zapornia_akool).mp3: dur 26.496!=26.525
+WARN asset_id=390 464_Đuôi cụt bụng đỏ (Hydrornis_phayrei).mp3: dur 28.56!=28.588
+WARN asset_id=394 470_Sơn ca (Alauda_gulgula).mp3: dur 44.696!=44.725
+WARN asset_id=402 481_Cun cút lưng hung (Turnix_suscitator).mp3: dur 26.122!=26.165
+WARN asset_id=403 483_Mi đuôi dài (Alcippe_nipalensis).mp3: dur 23.4!=23.435
+WARN asset_id=411 491_Chìa vôi trắng (Motacilla_alba).mp3: dur 7.184!=7.224
+WARN asset_id=419 500_Phường chèo đỏ lớn (Pericrocotus_flammeus).mp3: dur 24.72!=24.735
+WARN asset_id=425 510_Khướu mỏ dẹt bé (Suthora_nipalensis).mp3: dur 19.128!=19.151
+WARN asset_id=426 511_Dẽ giun lớn (Gallinago_nemoricola).mp3: dur 23.592!=23.615
+WARN asset_id=427 512_Chào mào khoang cổ (Hemixos_flavala).mp3: dur 32.389!=32.4
+WARN asset_id=431 518_Chào mào vàng đầu đen (Pycnonotus_melanicterus).mp3: dur 24.242!=24.263
+WARN asset_id=435 524_Chào mào (Pycnonotus_jocosus).mp3: dur 10.658!=10.698
+WARN asset_id=438 527_Bông lau ngực nâu (Pycnonotus_xanthorrhous).mp3: dur 24.696!=24.739
+WARN asset_id=441 530_Bông lau Trung Quốc (Pycnonotus_sinensis).mp3: dur 30.224!=30.273
+WARN asset_id=443 533_Bông lau tai trắng (Pycnonotus_aurigaster).mp3: dur 17.677!=17.688
+WARN asset_id=447 537_Bạc má bụng vàng (Parus_monticolus).mp3: dur 16.909!=16.92
+WARN asset_id=449 539_Bông lau vàng (Pycnonotus_flavescens).mp3: dur 11.701!=11.712
+WARN asset_id=450 540_Bạc má mào (Machlolophus_spilonotus).mp3: dur 21.603!=21.642
+WARN asset_id=451 541_Choắt nâu (Tringa_glareola).mp3: dur 10.423!=10.452
+WARN asset_id=454 545_Bông lau tai vằn (Criniger_ochraceus).mp3: dur 20.437!=20.448
+WARN asset_id=455 546_Chim mào vàng (Melanochlora_sultanea).mp3: dur 22.753!=22.778
+WARN asset_id=456 547_Choắt lớn (Tringa_nebularia).mp3: dur 23.249!=23.298
+WARN asset_id=461 552_Trèo cây huyệt hung (Sitta_nagaensis).mp3: dur 35.749!=35.76
+WARN asset_id=466 559_Choắt chân màng bé (Tringa_stagnatilis).mp3: dur 3.448!=3.479
+WARN asset_id=467 561_Trèo cây mỏ vàng (Sitta_solangiae).mp3: dur 11.077!=11.088
+WARN asset_id=470 566_Cành cạch đen (Hypsipetes_leucocephalus).mp3: dur 35.5!=35.518
+WARN asset_id=473 571_Dẽ lớn ngực đốm (Calidris_tenuirostris).mp3: dur 15.672!=15.692
+WARN asset_id=475 573_Hút mật họng nâu (Anthreptes_malacensis).mp3: dur 37.695!=37.74
+WARN asset_id=477 575_Chim xanh hông vàng (Chloropsis_moluccensis).mp3: dur 33.0!=33.024
+WARN asset_id=478 576_Hút mật bụng vạch (Arachnothera_magna).mp3: dur 44.539!=44.59
+WARN asset_id=480 578_Chim nghệ ngực vàng (Oriolus_traillii).mp3: dur 27.253!=27.264
+WARN asset_id=481 579_Hút mật lưng đen (Aethopyga_saturata).mp3: dur 29.448!=29.477
+WARN asset_id=484 581_Hút mật họng hồng (Leptocoma_siparaja).mp3: dur 30.407!=30.447
+WARN asset_id=486 584_Lội suối (Enicurus_schistaceus).mp3: dur 13.896!=13.92
+WARN asset_id=489 588_Hút mật họng tím (Aethopyga_nipalensis).mp3: dur 22.413!=22.451
+WARN asset_id=494 593_Hoét đá (Monticola_solitarius).mp3: dur 75.468!=75.512
+WARN asset_id=500 600_Hút mật ngực đỏ (Aethopyga_gouldiae).mp3: dur 31.478!=31.533

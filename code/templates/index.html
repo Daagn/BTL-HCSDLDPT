@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tìm kiếm tiếng chim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1"></div>
+  <div class="bg-orb bg-orb-2"></div>
+
+  <!-- Top Glass Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 7h.01" />
+            <path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20" />
+            <path d="m20 7 2 .5-2 .5" />
+            <path d="M10 18v3" />
+            <path d="M14 17.75V21" />
+            <path d="M7 18a6 6 0 0 0 3.84-10.61" />
+          </svg>
+        </div>
+        <span class="brand-name">Tìm kiếm tiếng chim</span>
+      </div>
+
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-tab active" data-tab="search" role="tab">Tìm kiếm</button>
+        <button class="nav-tab" data-tab="features" role="tab">Đặc trưng</button>
+        <button class="nav-tab" data-tab="history" role="tab">Lịch sử</button>
+        <button class="nav-tab" data-tab="stats" role="tab">Thống kê</button>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="pill-count">{{ total_birds }} loài</span>
+        <div class="settings-wrap">
+          <button id="btnSettings" class="icon-btn" title="Thiết lập" aria-label="Thiết lập">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+            </svg>
+          </button>
+          <div id="settingsPopover" class="popover hidden">
+            <div class="pop-title">Thiết lập</div>
+            <label class="pop-field">
+              <span>Độ đo</span>
+              <select id="optMetric">
+                <option value="balanced_euclidean" selected>Euclid 3 nhóm</option>
+                <option value="euclidean">Euclid 62D</option>
+                <option value="cosine">Cosine</option>
+              </select>
+            </label>
+            <label class="pop-field">
+              <div class="pop-row">
+                <span>Top-K</span>
+                <strong id="optTopKVal">5</strong>
+              </div>
+              <input id="optTopK" type="range" min="1" max="10" value="5" />
+            </label>
+            <label class="pop-toggle">
+              <span>Lưu lịch sử</span>
+              <input id="optSave" type="checkbox" checked />
+              <span class="switch"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== TAB 1: TÌM KIẾM ==================== -->
+    <section id="tab-search" class="tab-panel active">
+      <div class="studio-card">
+        <div class="studio-left">
+          <div class="mode-switch">
+            <button class="mode-btn active" data-mode="upload">Tải tệp</button>
+            <button class="mode-btn" data-mode="sample">Mẫu có sẵn</button>
+          </div>
+
+          <!-- Mode 1: Upload -->
+          <div id="panelUpload" class="mode-panel">
+            <div id="dropZone" class="dropzone">
+              <input id="fileInput" type="file" accept=".wav,.mp3,audio/*" hidden />
+              <div class="dz-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20" /><path d="M8 6v12" /><path d="M16 6v12" /><path d="M4 10v4" /><path d="M20 10v4" />
+                </svg>
+              </div>
+              <div class="dz-title">Kéo thả hoặc chọn tệp âm thanh</div>
+              <div class="dz-sub">WAV · MP3</div>
+            </div>
+            <div id="fileChip" class="file-chip hidden">
+              <span id="fileChipName" class="file-chip-name"></span>
+              <button id="btnClearFile" class="chip-close" title="Xóa">×</button>
+            </div>
+          </div>
+
+          <!-- Mode 2: Sample picker -->
+          <div id="panelSample" class="mode-panel hidden">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+              </svg>
+              <input id="birdFilter" type="text" placeholder="Tìm tên chim..." autocomplete="off" />
+            </div>
+            <div id="birdList" class="bird-list"></div>
+            <label class="inline-toggle">
+              <input id="optExcludeSelf" type="checkbox" />
+              <span class="switch sm"></span>
+              <span>Loại bản ghi gốc</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Right: Acoustic Query Deck -->
+        <div class="studio-right">
+          <div class="query-deck">
+            <div class="deck-top">
+              <span class="deck-tag">Âm thanh truy vấn</span>
+              <div id="deckWave" class="wave-bars">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div id="deckTitle" class="deck-title">Chưa chọn âm thanh</div>
+            <div class="deck-player">
+              <button id="deckPlayBtn" class="deck-play" disabled aria-label="Phát">
+                <svg class="ic-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                <svg class="ic-pause hidden" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1" /><rect x="14" y="4" width="4" height="16" rx="1" /></svg>
+              </button>
+              <div class="deck-scrubber-wrap">
+                <div id="deckTrack" class="deck-track">
+                  <div id="deckFill" class="deck-fill"></div>
+                </div>
+                <div class="deck-times">
+                  <span id="deckCur">0:00</span>
+                  <span id="deckDur">0:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button id="btnSearch" class="btn-primary" disabled>
+            <span class="btn-text">Tìm kiếm</span>
+            <span class="spinner hidden"></span>
+          </button>
+          <div id="searchError" class="alert-error hidden"></div>
+        </div>
+      </div>
+
+      <!-- Results Area -->
+      <div id="resultsWrap" class="results-wrap hidden">
+        <div id="warningBanner" class="alert-warn hidden"></div>
+
+        <div class="kpi-strip">
+          <div class="kpi-tile"><span class="kpi-lbl">Định dạng</span><strong id="kpiFmt">—</strong></div>
+          <div class="kpi-tile"><span class="kpi-lbl">Thời lượng</span><strong id="kpiDur">—</strong></div>
+          <div class="kpi-tile"><span class="kpi-lbl">Trích xuất</span><strong id="kpiExt">—</strong></div>
+          <div class="kpi-tile"><span class="kpi-lbl">Tìm kiếm</span><strong id="kpiSrch">—</strong></div>
+        </div>
+
+        <div class="section-head">
+          <h2 id="resultsTitle">Top-5 tương đồng</h2>
+        </div>
+
+        <div id="hitsList" class="hits-list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: ĐẶC TRƯNG ==================== -->
+    <section id="tab-features" class="tab-panel">
+      <div id="featEmpty" class="empty-card">Thực hiện tìm kiếm để xem đặc trưng.</div>
+      <div id="featContent" class="hidden">
+        <div class="card">
+          <div class="card-head">
+            <h3>Đóng góp 3 nhóm</h3>
+            <div class="legend">
+              <span><i class="dot dot-g1"></i>ZCR</span>
+              <span><i class="dot dot-g2"></i>Phổ</span>
+              <span><i class="dot dot-g3"></i>MFCC</span>
+            </div>
+          </div>
+          <div id="groupBars" class="group-bars"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Vector 66D → 62D</h3>
+            <div id="featFilters" class="filter-pills">
+              <button class="pill-filter active" data-grp="ALL">Tất cả</button>
+              <button class="pill-filter" data-grp="ZCR">ZCR</button>
+              <button class="pill-filter" data-grp="Phổ">Phổ</button>
+              <button class="pill-filter" data-grp="MFCC">MFCC</button>
+              <button class="pill-filter" data-grp="Loại">Loại</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Đặc trưng</th>
+                  <th>Nhóm</th>
+                  <th class="num">Thô</th>
+                  <th class="num">Median</th>
+                  <th class="num">IQR</th>
+                  <th class="num">Z (62D)</th>
+                  <th class="center">Dùng</th>
+                </tr>
+              </thead>
+              <tbody id="featTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: LỊCH SỬ ==================== -->
+    <section id="tab-history" class="tab-panel">
+      <div class="history-grid">
+        <div class="card">
+          <div class="card-head">
+            <h3>Phiên gần đây</h3>
+          </div>
+          <div id="historySessions" class="session-list"></div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <h3 id="historyDetailTitle">Chi tiết kết quả</h3>
+          </div>
+          <div id="historyDetail" class="history-detail">
+            <div class="empty-inline">Chọn một phiên bên trái.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: THỐNG KÊ ==================== -->
+    <section id="tab-stats" class="tab-panel">
+      <div class="kpi-strip">
+        <div class="kpi-tile"><span class="kpi-lbl">Loài</span><strong id="stSpecies">—</strong></div>
+        <div class="kpi-tile"><span class="kpi-lbl">Nhóm chim</span><strong id="stGroups">—</strong></div>
+        <div class="kpi-tile"><span class="kpi-lbl">Vector 62D</span><strong id="stVectors">—</strong></div>
+        <div class="kpi-tile"><span class="kpi-lbl">Phiên tìm kiếm</span><strong id="stSessions">—</strong></div>
+      </div>
+
+      <div class="stats-two">
+        <div class="card">
+          <div class="card-head"><h3>Top 10 nhóm chim</h3></div>
+          <div id="stTopGroups" class="bar-chart"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Định dạng tệp</h3></div>
+          <div id="stFormats" class="bar-chart"></div>
+        </div>
+      </div>
+
+      <div id="stChartsGrid" class="charts-grid"></div>
+    </section>
+  </main>
+
+  <!-- Spectrogram Comparison Modal -->
+  <div id="specModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="specModal"></div>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="specModalTitle">Phổ Spectrogram</h3>
+        <button class="icon-btn" data-close="specModal" aria-label="Đóng">×</button>
+      </div>
+      <div class="spec-grid">
+        <div class="spec-box">
+          <div id="specQueryLoader" class="spec-loader">Đang tạo phổ...</div>
+          <img id="specQueryImg" alt="Phổ truy vấn" class="hidden" />
+        </div>
+        <div class="spec-box">
+          <div id="specHitLoader" class="spec-loader">Đang tạo phổ...</div>
+          <img id="specHitImg" alt="Phổ kết quả" class="hidden" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="imgModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="imgModal"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-head">
+        <h3 id="imgModalTitle"></h3>
+        <button class="icon-btn" data-close="imgModal" aria-label="Đóng">×</button>
+      </div>
+      <img id="imgModalSrc" alt="" class="lightbox-img" />
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

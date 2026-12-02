@@ -1,0 +1,243 @@
+{
+  "intermediate_4b": {
+    "query_recording_id": 2,
+    "query_species": "Dẽ mỏ rộng (Calidris falcinellus)",
+    "query_file": "002_Dẽ mỏ rộng (Calidris_falcinellus).wav",
+    "extract_ms": 304.82,
+    "search_ms": 0.493,
+    "top5": [
+      {
+        "rank": 1,
+        "recording_id": 128,
+        "vietnamese_name": "Chích đầm lầy nhỏ",
+        "scientific_name": "Acrocephalus schoenobaenus",
+        "distance": 0.48557,
+        "similarity_pct": 67.31,
+        "d_g1": 0.1377,
+        "d_g2": 0.4509,
+        "d_g3": 0.6965,
+        "pct_g1": 2.7,
+        "pct_g2": 28.7,
+        "pct_g3": 68.6
+      },
+      {
+        "rank": 2,
+        "recording_id": 544,
+        "vietnamese_name": "Khướu mào cổ hung",
+        "scientific_name": "Garrulax ruficollis",
+        "distance": 0.53927,
+        "similarity_pct": 64.97,
+        "d_g1": 0.2068,
+        "d_g2": 0.5106,
+        "d_g3": 0.7543,
+        "pct_g1": 4.9,
+        "pct_g2": 29.9,
+        "pct_g3": 65.2
+      },
+      {
+        "rank": 3,
+        "recording_id": 176,
+        "vietnamese_name": "Vịt khoang",
+        "scientific_name": "Tadorna tadorna",
+        "distance": 0.57088,
+        "similarity_pct": 63.66,
+        "d_g1": 0.2999,
+        "d_g2": 0.6103,
+        "d_g3": 0.7178,
+        "pct_g1": 9.2,
+        "pct_g2": 38.1,
+        "pct_g3": 52.7
+      },
+      {
+        "rank": 4,
+        "recording_id": 86,
+        "vietnamese_name": "Chích đuôi cụt bụng vàng",
+        "scientific_name": "Abroscopus superciliaris",
+        "distance": 0.59398,
+        "similarity_pct": 62.74,
+        "d_g1": 0.1582,
+        "d_g2": 0.6393,
+        "d_g3": 0.7904,
+        "pct_g1": 2.4,
+        "pct_g2": 38.6,
+        "pct_g3": 59.0
+      },
+      {
+        "rank": 5,
+        "recording_id": 34,
+        "vietnamese_name": "Nhàn hồng",
+        "scientific_name": "Sterna dougallii",
+        "distance": 0.60007,
+        "similarity_pct": 62.5,
+        "d_g1": 0.1277,
+        "d_g2": 0.5783,
+        "d_g3": 0.8541,
+        "pct_g1": 1.5,
+        "pct_g2": 31.0,
+        "pct_g3": 67.5
+      }
+    ]
+  },
+  "scenario1_self_retrieval": {
+    "n_queries": 10,
+    "top1_accuracy_pct": 100.0,
+    "max_distance_wav": 0.0,
+    "max_distance_mp3": 4.38e-05,
+    "mean_extract_ms": 371.74,
+    "mean_search_ms": 0.498,
+    "mean_total_ms": 376.23
+  },
+  "scenario2_robustness": [
+    {
+      "transform_code": "gain_minus_12db",
+      "transform_label": "Giảm âm lượng -12 dB",
+      "n_queries": 15,
+      "top1_acc_pct": 100.0,
+      "top5_acc_pct": 100.0,
+      "mrr": 1.0,
+      "mean_dist_to_self": 0.0003,
+      "median_rank": 1.0,
+      "mean_extract_ms": 200.9
+    },
+    {
+      "transform_code": "active_10s",
+      "transform_label": "Cắt 10s năng lượng cao",
+      "n_queries": 15,
+      "top1_acc_pct": 93.33,
+      "top5_acc_pct": 100.0,
+      "mrr": 0.9667,
+      "mean_dist_to_self": 0.196,
+      "median_rank": 1.0,
+      "mean_extract_ms": 75.5
+    },
+    {
+      "transform_code": "middle_5s",
+      "transform_label": "Cắt 5s giữa bản ghi",
+      "n_queries": 15,
+      "top1_acc_pct": 86.67,
+      "top5_acc_pct": 100.0,
+      "mrr": 0.9222,
+      "mean_dist_to_self": 0.2432,
+      "median_rank": 1.0,
+      "mean_extract_ms": 40.6
+    },
+    {
+      "transform_code": "noise_snr20",
+      "transform_label": "Thêm nhiễu trắng (SNR 20 dB)",
+      "n_queries": 15,
+      "top1_acc_pct": 53.33,
+      "top5_acc_pct": 60.0,
+      "mrr": 0.582,
+      "mean_dist_to_self": 0.5367,
+      "median_rank": 1.0,
+      "mean_extract_ms": 202.6
+    },
+    {
+      "transform_code": "noise_snr10",
+      "transform_label": "Thêm nhiễu trắng (SNR 10 dB)",
+      "n_queries": 15,
+      "top1_acc_pct": 6.67,
+      "top5_acc_pct": 20.0,
+      "mrr": 0.1256,
+      "mean_dist_to_self": 1.0088,
+      "median_rank": 60.0,
+      "mean_extract_ms": 203.6
+    }
+  ],
+  "scenario3_metric_comparison": [
+    {
+      "metric": "balanced_euclidean",
+      "metric_label": "Euclid cân bằng 3 nhóm (birdfeat)",
+      "n_queries": 378,
+      "genus_hit1_pct": 3.17,
+      "genus_hit5_pct": 11.11,
+      "genus_p_at_5_pct": 2.49,
+      "genus_mrr": 0.0864,
+      "avg_search_ms": 0.1086
+    },
+    {
+      "metric": "euclidean",
+      "metric_label": "Euclid thuần 62D",
+      "n_queries": 378,
+      "genus_hit1_pct": 2.65,
+      "genus_hit5_pct": 13.76,
+      "genus_p_at_5_pct": 2.91,
+      "genus_mrr": 0.0891,
+      "avg_search_ms": 0.067
+    },
+    {
+      "metric": "cosine",
+      "metric_label": "Khoảng cách Cosine",
+      "n_queries": 378,
+      "genus_hit1_pct": 2.91,
+      "genus_hit5_pct": 14.55,
+      "genus_p_at_5_pct": 3.12,
+      "genus_mrr": 0.0963,
+      "avg_search_ms": 0.0667
+    },
+    {
+      "metric": "random_baseline",
+      "metric_label": "Mức ngẫu nhiên (Baseline)",
+      "n_queries": 378,
+      "genus_hit1_pct": 0.8,
+      "genus_hit5_pct": 3.89,
+      "genus_p_at_5_pct": 0.8,
+      "genus_mrr": null,
+      "avg_search_ms": null
+    }
+  ],
+  "scenario4_unseen_species": {
+    "n_heldout_species": 10,
+    "remaining_db_size": 490,
+    "same_genus_in_top1_count": 0,
+    "same_genus_in_top5_count": 3,
+    "mean_top1_distance": 0.5078,
+    "mean_top5_distance": 0.5722
+  },
+  "scenario5_edge_cases": [
+    {
+      "case_id": "E1_missing_file",
+      "description": "Tệp không tồn tại",
+      "status": "REJECTED_SAFELY",
+      "top1_result": "-",
+      "message": "FileNotFoundError: Không tìm thấy tệp âm thanh truy vấn: C:\\Users\\222277~1\\AppData\\Local\\Temp\\bird_edge_q93i70ux\\khong_ton_tai.mp3"
+    },
+    {
+      "case_id": "E2_empty_file",
+      "description": "Tệp rỗng (0 byte)",
+      "status": "REJECTED_SAFELY",
+      "top1_result": "-",
+      "message": "ValueError: Tệp âm thanh rỗng (0 byte): empty.wav"
+    },
+    {
+      "case_id": "E3_invalid_format",
+      "description": "Tệp sai định dạng (text giả .wav)",
+      "status": "REJECTED_SAFELY",
+      "top1_result": "-",
+      "message": "ValueError: Không nhận diện được định dạng (không phải WAV/MP3)"
+    },
+    {
+      "case_id": "E4_very_short_0.1s",
+      "description": "Tệp rất ngắn (0.1 giây, sóng sin 3 kHz)",
+      "status": "HANDLED_WITH_WARNING",
+      "top1_result": "Bồ câu Nicoba (d=2.132)",
+      "message": "Tệp âm thanh rất ngắn (0.100s < 0.5s); kết quả thống kê mean/std có thể kém ổn định."
+    },
+    {
+      "case_id": "E5_pure_silence_3s",
+      "description": "Tệp im lặng hoàn toàn (3 giây)",
+      "status": "HANDLED_WITH_WARNING",
+      "top1_result": "Bồ câu Nicoba (d=2.152)",
+      "message": "Tín hiệu gần như im lặng hoàn toàn (RMS < 1e-6); kết quả tìm kiếm có thể không có ý nghĩa."
+    }
+  ],
+  "latency_stats": {
+    "n_runs": 90,
+    "extract_ms_mean": 151.1,
+    "extract_ms_median": 180.42,
+    "extract_ms_max": 294.67,
+    "search_ms_mean": 0.4703,
+    "search_ms_median": 0.4205,
+    "search_ms_max": 1.249
+  }
+}
